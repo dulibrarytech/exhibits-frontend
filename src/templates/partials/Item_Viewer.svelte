@@ -87,10 +87,6 @@
 					<br>
 				{/if}
 
-				{#if date}
-					<div class="date" aria-label="Item date: {date}" use:formatStripHtmlTags>{date}</div>
-				{/if}
-
 				{#if caption}
 					<div class="caption" aria-label="Item caption: {caption}" use:formatStripHtmlTags>{caption}</div>
 					<br>
