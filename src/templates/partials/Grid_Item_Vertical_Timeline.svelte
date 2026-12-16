@@ -144,6 +144,7 @@
     .card__title{
         --rTitleMarginTop: var(--cardTitleMarginTop, 1rem);
         font-size: var(--cardTitleFontSize, 1.25rem);
+        text-align: center;
     }
 
     /*
